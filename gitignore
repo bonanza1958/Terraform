@@ -1,0 +1,27 @@
+# Directorios .terraform locales
+**/.terraform/*
+
+# Archivos .tfstate
+*.tfstate
+*.tfstate.*
+
+# Archivos de registro de errores
+crash.log
+
+# Excluir archivos .tfvars que pueden contener datos sensibles
+*.tfvars
+*.tfvars.json
+
+# Ignorar archivos override
+*_override.tf
+*_override.tf.json
+
+# Incluir archivos override que sí quieres versionar
+# !example_override.tf
+
+# Ignorar archivos de planificación
+*.tfplan
+
+# Ignorar archivos de configuración CLI
+.terraformrc
+terraform.rc
